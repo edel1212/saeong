@@ -1,0 +1,49 @@
+### OS ###
+.DS_Store
+Thumbs.db
+
+### IDE - IntelliJ / Android Studio ###
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+### IDE - VS Code ###
+.vscode/
+
+### Logs ###
+*.log
+
+### Environment / Secrets ###
+.env
+.env.*
+!.env.example
+
+### Server - Gradle / Kotlin ###
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+.kotlin/
+
+### App - Flutter / Dart ###
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# Android
+**/android/local.properties
+**/android/.cxx/
+**/android/key.properties
+*.jks
+*.keystore
+
+# iOS / macOS
+**/ios/Pods/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/ephemeral/
+**/macos/Flutter/ephemeral/
+xcuserdata/
